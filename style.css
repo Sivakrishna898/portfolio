@@ -1,91 +1,111 @@
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
 }
 
 body{
-    background:#f4f6f9;
-    color:#333;
+background:#f4f6f9;
+color:#333;
 }
 
 header{
-    background:#0a66c2;
-    color:white;
-    padding:40px 20px;
-    text-align:center;
+background:#0a66c2;
+color:white;
+text-align:center;
+padding:40px 20px;
 }
 
 .hero img{
-    width:180px;
-    height:180px;
-    border-radius:50%;
-    object-fit:cover;
-    border:5px solid white;
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid white;
 }
 
 .hero h1{
-    margin-top:15px;
-    font-size:42px;
+margin-top:15px;
+font-size:42px;
 }
 
 .tagline{
-    margin-top:10px;
-    font-size:20px;
+margin-top:10px;
+font-size:20px;
 }
 
 .buttons{
-    margin-top:20px;
+margin-top:20px;
 }
 
 .buttons a{
-    text-decoration:none;
-    background:white;
-    color:#0a66c2;
-    padding:10px 20px;
-    margin:5px;
-    border-radius:8px;
-    font-weight:bold;
+text-decoration:none;
+background:white;
+color:#0a66c2;
+padding:10px 20px;
+margin:5px;
+border-radius:8px;
+font-weight:bold;
 }
 
 section{
-    max-width:1000px;
-    margin:40px auto;
-    padding:0 20px;
+max-width:1000px;
+margin:40px auto;
+padding:0 20px;
 }
 
 h2{
-    color:#0a66c2;
-    margin-bottom:20px;
+color:#0a66c2;
+margin-bottom:20px;
 }
 
 .skills{
-    display:flex;
-    flex-wrap:wrap;
-    gap:10px;
+display:flex;
+flex-wrap:wrap;
+gap:10px;
 }
 
 .skills span{
-    background:#0a66c2;
-    color:white;
-    padding:10px 15px;
-    border-radius:20px;
+background:#0a66c2;
+color:white;
+padding:10px 15px;
+border-radius:20px;
 }
 
 .project-card{
-    background:white;
-    padding:20px;
-    margin-bottom:20px;
-    border-radius:12px;
-    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:12px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
 }
 
 .project-card h3{
-    color:#0a66c2;
-    margin-bottom:10px;
+color:#0a66c2;
+margin-bottom:10px;
 }
 
 p{
-    line-height:1.8;
+line-height:1.8;
 }
+
+footer{
+background:#0a66c2;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+.project-card a{
+display:inline-block;
+margin-top:10px;
+padding:8px 15px;
+background:#0a66c2;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+.project-card a:hover
